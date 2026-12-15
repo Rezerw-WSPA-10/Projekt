@@ -15,4 +15,4 @@ Z przypadków użycia i operacji systemu. Mapa ekranów i wireframe'y powstaną 
 | Definiowanie terminu | Wykładowca | OP-06 | consultation_slot |
 | Zmiana sali | Wykładowca | PU-05, OP-07 | consultation_slot, room |
 | Zarządzanie kontami | Administrator | PU-06, OP-08 | app_user |
-| Słowniki (sale, przedmioty) | Administrator | zarzadzajSlownikami | room, subject |
+| Słowniki (sale, przedmioty) | Administrator | PU-06, OP-09 | room, subject |
