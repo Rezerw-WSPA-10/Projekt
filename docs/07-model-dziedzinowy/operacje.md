@@ -12,6 +12,8 @@ Każda strzałka UI → API w diagramach sekwencji to jedna operacja. Kolumna �
 | OP-06 | `zdefiniujTermin` | Wykładowca | data, godziny, sala | nowy termin | BLEDNY_ZAKRES_CZASU | do ustalenia | FR-11 |
 | OP-07 | `zmienSale` | Wykładowca | termin, sala | zmieniona sala, powiadomienia | BRAK_UPRAWNIEN | PU-05 | FR-12, FR-06, BR-05 |
 | OP-08 | `zarzadzajKontem` | Administrator | konto, akcja (załóż, zablokuj) | zmienione konto | — | PU-06 | FR-14 |
+| OP-09 | `zarzadzajSlownikami` | Administrator | słownik (sala, przedmiot, jednostka), akcja (dodaj, zmień, usuń) | zmieniony słownik | — | PU-06 | FR-02, FR-12 |
+| OP-10 | `wyslijPowiadomienia` | System | zdarzenie (zapis, zmiana sali), adresaci | wysłane powiadomienia | do ustalenia (Q-08) | wyzwalana przez OP-02 i OP-07 | FR-05, FR-06, BR-05 |
 
 Operacja bez PU lub PU bez operacji to pytanie: OP-06 nie ma PU (dodać do PU-05 lub utworzyć PU-07).
 Numery PU zrównajcie z waszym plikiem `docs/05-przypadki-uzycia/`.
