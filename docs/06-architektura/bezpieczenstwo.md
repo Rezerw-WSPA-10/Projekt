@@ -4,7 +4,7 @@
 
 | Operacja | Student | Wykładowca | Administrator | System |
 |---|---|---|---|---|
-| `pobierzTerminyWykladowcy` | ✔ | ✔ | — | — |
+| `pobierzTerminyWykladowcy` | ✔ | — | — | — |
 | `utworzRezerwacje` | W | — | — | — |
 | `zaproponujNajblizszeTerminy` | ✔ | — | — | — |
 | `anulujRezerwacje` | W | — | — | — |
