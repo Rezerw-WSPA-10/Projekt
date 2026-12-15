@@ -12,4 +12,4 @@
 - PU-03 Rezygnacja z zapisu (Student), US-02
 - PU-04 Przegląd zapisanych w kalendarzu (Wykładowca), US-03
 - PU-05 Zmiana sali konsultacji (Wykładowca), P-02
-- PU-06 Zarządzanie kontami (Administrator), FR-14
+- PU-06 Zarządzanie kontami i słownikami (Administrator), FR-14
