@@ -2,7 +2,7 @@
 
 Wersja 0.1. Ekrany wynikają z przypadków użycia, operacji systemu i tabel. Poniżej lista ekranów, mapa w `mapa-ekranow.md`, przepływy w `przeplywy.md`.
 
-Wireframe ekranu kluczowego: `ekrany/UI-04-moje-zapisy.png`. Link do prototypu (Figma / Penpot): <wstawić po utworzeniu>
+Wireframe ekranu kluczowego: `ekrany/UI-04-moje-zapisy.svg`. Link do prototypu (Figma / Penpot): <wstawić po utworzeniu>
 
 ## Lista ekranów
 
@@ -25,7 +25,7 @@ Ekran bez PU lub FR to pytanie: kto go zamówił? UI-07 nie ma PU (OP-06 w `docs
 
 - `mapa-ekranow.md`: mapa z podziałem na role
 - `przeplywy.md`: przepływy ze ścieżką błędu
-- `ekrany/`: karty ekranów i wireframe’y (źródło i eksport PNG obok siebie)
+- `ekrany/`: karty ekranów i wireframe’y (wireframe obok karty)
 - `szkice/`: zdjęcia szkiców z warsztatu (zmniejszone)
 - `test-uzytecznosci-plan.md`: plan testu (zajęcia 11)
 - `kandydaci-na-ekrany.md`: pierwsza wersja listy (zajęcia 9)
